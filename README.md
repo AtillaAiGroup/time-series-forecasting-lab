@@ -12,6 +12,12 @@ flagging, and a rolling-origin backtesting harness. Every number in
 the benchmark below was measured by running the harness on seeded
 synthetic data; regenerate it yourself in one command.
 
+![Holdout forecast: LagRidge and Holt-Winters vs the actual last 12 points, with 90% conformal band](docs/assets/results.svg)
+
+![Eleven from-scratch forecasters in five families, feeding rolling-origin evaluation](docs/assets/architecture.svg)
+
+*Visuals are generated from the seeded synthetic series and the repo's own backtest harness: `PYTHONPATH=src python -m time_series_lab.plotting`.*
+
 ## Models
 
 | Family | Models |
