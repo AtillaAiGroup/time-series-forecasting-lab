@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img">
+<title>Eleven from-scratch forecasters in five families</title>
+<rect width="1240" height="560" fill="#FFFFFF"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#667085"/></marker></defs>
+<text x="64" y="66" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="800" fill="#EA580C" text-anchor="start">ARCHITECTURE</text>
+<text x="64" y="112" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#17233B" text-anchor="start">Eleven forecasters, five families, zero dependencies</text>
+<rect x="64" y="238" width="176" height="96" rx="14" fill="#17233B"/>
+<text x="152" y="280" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">series y</text>
+<text x="152" y="308" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#D0D5DD" text-anchor="middle">pure Python lists</text>
+<path d="M240,286 C300,286 300,178 356,178" fill="none" stroke="#667085" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="362" y="146" width="430" height="64" rx="12" fill="#F9FAFB" stroke="#667085" stroke-width="2"/>
+<rect x="362" y="146" width="10" height="64" fill="#667085"/>
+<text x="392" y="186" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">Baselines</text>
+<text x="560" y="173" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">Naive · SeasonalNaive</text>
+<path d="M792,178 C850,178 850,286 904,286" fill="none" stroke="#667085" stroke-width="2" opacity="0.65" marker-end="url(#a)"/>
+<path d="M240,286 C300,286 300,254 356,254" fill="none" stroke="#1D4ED8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="362" y="222" width="430" height="64" rx="12" fill="#F9FAFB" stroke="#1D4ED8" stroke-width="2"/>
+<rect x="362" y="222" width="10" height="64" fill="#1D4ED8"/>
+<text x="392" y="262" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">ETS</text>
+<text x="560" y="249" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">SES · Holt · Holt-damped</text>
+<text x="560" y="270" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">Holt-Winters (additive)</text>
+<path d="M792,254 C850,254 850,286 904,286" fill="none" stroke="#1D4ED8" stroke-width="2" opacity="0.65" marker-end="url(#a)"/>
+<path d="M240,286 C300,286 300,330 356,330" fill="none" stroke="#0F766E" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="362" y="298" width="430" height="64" rx="12" fill="#F9FAFB" stroke="#0F766E" stroke-width="2"/>
+<rect x="362" y="298" width="10" height="64" fill="#0F766E"/>
+<text x="392" y="338" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">Classical</text>
+<text x="560" y="325" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">Theta · Croston-SBA</text>
+<text x="560" y="346" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">(intermittent demand)</text>
+<path d="M792,330 C850,330 850,286 904,286" fill="none" stroke="#0F766E" stroke-width="2" opacity="0.65" marker-end="url(#a)"/>
+<path d="M240,286 C300,286 300,406 356,406" fill="none" stroke="#EA580C" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="362" y="374" width="430" height="64" rx="12" fill="#F9FAFB" stroke="#EA580C" stroke-width="2"/>
+<rect x="362" y="374" width="10" height="64" fill="#EA580C"/>
+<text x="392" y="414" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">Statistical</text>
+<text x="560" y="401" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">AR(p) + AIC selection</text>
+<text x="560" y="422" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">ARIMA-lite (Hannan–Rissanen)</text>
+<path d="M792,406 C850,406 850,286 904,286" fill="none" stroke="#EA580C" stroke-width="2" opacity="0.65" marker-end="url(#a)"/>
+<path d="M240,286 C300,286 300,482 356,482" fill="none" stroke="#7C3AED" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="362" y="450" width="430" height="64" rx="12" fill="#F9FAFB" stroke="#7C3AED" stroke-width="2"/>
+<rect x="362" y="450" width="10" height="64" fill="#7C3AED"/>
+<text x="392" y="490" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">ML</text>
+<text x="560" y="477" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">LagRidge: lags + Fourier</text>
+<text x="560" y="498" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">ridge, recursive</text>
+<path d="M792,482 C850,482 850,286 904,286" fill="none" stroke="#7C3AED" stroke-width="2" opacity="0.65" marker-end="url(#a)"/>
+<rect x="910" y="196" width="266" height="180" rx="14" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1043" y="238" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="800" fill="#17233B" text-anchor="middle">Honest evaluation</text>
+<text x="1043" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="middle">rolling-origin backtest</text>
+<text x="1043" y="296" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="middle">conformal intervals</text>
+<text x="1043" y="320" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="middle">quantile forecasts</text>
+<text x="1043" y="344" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="middle">MAE · RMSE · sMAPE · MASE</text>
+<text x="1043" y="368" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="middle">coverage / width · pinball</text>
+<text x="64" y="542" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#667085" text-anchor="start">Plus STL-like decomposition, ACF, Ljung–Box and MAD anomaly flags — all implemented from scratch.</text>
+</svg>
